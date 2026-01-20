@@ -23,14 +23,3 @@ with col2:
 
 st.markdown("---")
 st.caption("Made with ❤️ | API: Dog CEO")
-```
-
-- **点击** "Commit new file"（页面底部绿色按钮）
-
-**4. 创建第二个文件：requirements.txt**
-- 再次点击 **"Add file"** → **"Create new file"**
-- **File name 输入：** `requirements.txt`
-- **粘贴这两行：**
-```
-streamlit
-requests
